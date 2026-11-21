@@ -17,7 +17,10 @@ if __name__ == '__main__':
             "Then execute again.")
 
     #Creating engine with a previously created MySQL local DB
-    engine = create_engine(f"mysql+pymysql://root:{password}@localhost:3306/mir4_DB")
+    ENGINE = "mysql+pymysql"
+    HOST = "localhost:3306"
+    DB = "mir4_DB"
+    engine = create_engine(f"{ENGINE}://root:{password}@{HOST}/{DB}")
 
     #Pushing dataset to database
     dataset = pd.read_csv("processed/final_dataset.csv")
