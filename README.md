@@ -57,7 +57,10 @@ Run: pip install -r requirements.txt
 Mac/Linux:<br>
 export DB_PASSWORD='your_password'<be>
 Windows:<br>
-set DB_PASSWORD=your_password
+set DB_PASSWORD=your_password<br>
+Optional: run pip install python-dotenv
+and import from dotenv import load_dotenv
+
 
 cd to project folder<br>
 Run: python scripts/pipeline.py

@@ -1,6 +1,7 @@
 import os
 from sqlalchemy import create_engine
 import pandas as pd
+from dotenv import load_dotenv
 
 #note to self: remember to use single quotes ' ' when pwd contains $ sign
 #and plz do not hardcode password....
@@ -8,6 +9,7 @@ import pandas as pd
 if __name__ == '__main__':
     #Getting local exported pwd, resets after terminal session ends
     print('Pushing data to local MySQL...')
+    load_dotenv()
     password = os.getenv("DB_PASSWORD")
     if not password:
         raise EnvironmentError(
